@@ -1,8 +1,8 @@
 import math
 from collections import Counter, defaultdict
 from elasticsearch import helpers
-from es_client import get_client
-from preprocessing import preprocess
+from src.es_client import get_client
+from src.preprocessing import preprocess
 
 DOCS_INDEX = 'scifact_docs'
 TERMS_INDEX = 'scifact_inverted_index'
