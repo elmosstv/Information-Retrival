@@ -10,10 +10,11 @@ from src.models.vsm import VSM
 from src.models.library_vsm import LibraryVSM
 from src.models.graph_of_words import GraphOfWords
 from src.models.contexual_embeddings import DenseRetrieval
-from src.models.es_bm25 import ElasticBM25   
+from src.models.es_bm25 import ElasticBM25 
+from src.models.library_bm25 import LibraryBM25  
 
 # Classes, not objects: each model is created inside the loop so we can time it
-MODEL_CLASSES = [OkapiBM25, VSM, GraphOfWords, DenseRetrieval, ElasticBM25, LibraryVSM]
+MODEL_CLASSES = [OkapiBM25, VSM, GraphOfWords, DenseRetrieval, ElasticBM25, LibraryVSM, LibraryBM25]
 
 REPORT_METRICS = ["NDCG@10", "Recall@100", "MRR@10", "MAP@100", "P@10"]
 RESULTS_DIR = "results"
