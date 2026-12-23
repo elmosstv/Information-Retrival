@@ -1,6 +1,6 @@
 import json
 from elasticsearch import helpers
-from es_client import get_client
+from src.es_client import get_client
 
 INDEX ='scifact_docs'
 CORPUS_PATH = 'dataset/corpus.jsonl'
